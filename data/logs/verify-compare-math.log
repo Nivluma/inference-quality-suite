@@ -1,0 +1,24 @@
+Tue Dec 15 04:32:59 UTC 2026
+92a805a06cbb139cacac007c7cdf401cafd9f3879a8417125f618439d880bfbd  scripts/chat_diagnostic.py
+2a4cafc8de9f2972ed9927984b39285452f37d55c0054d51a7b29681ca135529  scripts/torch_check.py
+a773ba0a9ef07bff1f36ee3275445a02d45c1564c2cbc909b67f59a03570b275  scripts/teacher_prefix.py
+d99d0583a5a370a696c2226d2de59487033edcf10b62b1c31a6330d8a5d7e2be  scripts/logit_metrics.py
+4bcdd2ea44dd9f2ed78aefed671fa2cecee283220d3a42a6dfba985369cf3b92  experiments/chat-math.json
+1ba7c8e009289253feeda24ec57624fbaca5b7da8697ef1c6ee8557189a52bc4  experiments/diagnostic-src/inspect.cpp
+b87909c3815570934a2d778114b31499d9420fd4c6651061b1246d4071370609  experiments/diagnostic-src/run.cpp
+ad2ca9ba87fff6e6760fc9d6bfb70d69327349bce9f7682e695ea570b71a961f  experiments/diagnostic-src/admission.hpp
+c5de4c2d21374ba88c2e4c16495edbe1cae3157e624d921c87052d8805527b5a  experiments/diagnostic-src/attention.hpp
+62eeae98a3c6dd9cdc3a08b50a7a5c7f30d679970a1a08f571c3119ec319f803  experiments/diagnostic-src/cache.hpp
+1d0c69307931d88a8344123cdbe5fde50314edfd60e7bee416e0b0b0ab712307  experiments/diagnostic-src/checkpoint.hpp
+c4536daf93ed41aaa5fceaacb3c53679f47f53c679dc649f34ed070a601b4577  experiments/diagnostic-src/expert_bank.hpp
+04eba891c4f16bd7ea210e718a777c1f459c9c624c54f9482aeea1cd068ea849  experiments/diagnostic-src/linear.hpp
+a162485b4a94c267c5e6035128f28cfd2a6d28b8f2d5a2a0df17001b323dbf5e  experiments/diagnostic-src/model.hpp
+6be75f0906a855fce135fa1e6946b58e6ffca6d5f6e3e6a079140758de73e6f1  experiments/diagnostic-src/numerics.hpp
+09b2bb07a21856b5e2c0ff37dcdc585296a7aa1e21f7cd2d02fbbded6efc3482  experiments/diagnostic-src/peer.hpp
+77ba07ed1c0a32b3f5dd6282f35ca88fcf8bad5aa2beb27892226e8041c8e6a0  experiments/diagnostic-src/layout.inc
+case math prompt [0, 128803, 1002, 982, 223, 907, 33, 9361, 1353, 418, 270, 1167, 16, 128804, 128822] gold [13723] live_first_hash_equal True
+decision 0 gold 13723 argmax 13723 13723 nll 0.00011428914141755714 0.00010908876242941498 kl 4.710800211385067e-06
+visible_gold 1 teacher_metal_hits 1 1 argmax_matches 1 mean_KL 4.710800211385067e-06 ppl 1.0001142956726703 1.0001090947128248
+decision 1 gold 1 argmax 1 1 nll 3.195036797643864e-07 5.589847703365684e-07 kl 1.1017347648927084e-07
+incl_eos 2 teacher_metal_hits 2 2 argmax_matches 2 mean_KL 2.410486843937169e-06 ppl 1.0000573059644726 1.0000548253764558
+guard exit=0 sampled_peak_KiB=240 swap_start_MiB=472.88 end_MiB=472.88 node=1 peak_sampled_MiB=472.88 thermal_peak=0

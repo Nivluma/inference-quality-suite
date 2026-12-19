@@ -1,0 +1,1 @@
+{"case": "code", "path": "logs/code-m6-r1.log", "prompt": "Complete this Python function with only its return line:\ndef square(n):", "generated": "```python\nreturn n * n\n```", "ids": [9854, 36490, 201, 3916, 313, 982, 313, 201, 9854, 1], "eos": true, "passes": false}

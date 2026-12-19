@@ -1,0 +1,28 @@
+Tue Dec 15 04:40:05 UTC 2026
+92a805a06cbb139cacac007c7cdf401cafd9f3879a8417125f618439d880bfbd  scripts/chat_diagnostic.py
+2a4cafc8de9f2972ed9927984b39285452f37d55c0054d51a7b29681ca135529  scripts/torch_check.py
+a773ba0a9ef07bff1f36ee3275445a02d45c1564c2cbc909b67f59a03570b275  scripts/teacher_prefix.py
+d99d0583a5a370a696c2226d2de59487033edcf10b62b1c31a6330d8a5d7e2be  scripts/logit_metrics.py
+59bf6b39f0314a2a3188e00b3947714e22b7136ba16de7eeb9bd20a2dbbd44ac  experiments/chat-json.json
+1ba7c8e009289253feeda24ec57624fbaca5b7da8697ef1c6ee8557189a52bc4  experiments/diagnostic-src/inspect.cpp
+b87909c3815570934a2d778114b31499d9420fd4c6651061b1246d4071370609  experiments/diagnostic-src/run.cpp
+ad2ca9ba87fff6e6760fc9d6bfb70d69327349bce9f7682e695ea570b71a961f  experiments/diagnostic-src/admission.hpp
+c5de4c2d21374ba88c2e4c16495edbe1cae3157e624d921c87052d8805527b5a  experiments/diagnostic-src/attention.hpp
+62eeae98a3c6dd9cdc3a08b50a7a5c7f30d679970a1a08f571c3119ec319f803  experiments/diagnostic-src/cache.hpp
+1d0c69307931d88a8344123cdbe5fde50314edfd60e7bee416e0b0b0ab712307  experiments/diagnostic-src/checkpoint.hpp
+c4536daf93ed41aaa5fceaacb3c53679f47f53c679dc649f34ed070a601b4577  experiments/diagnostic-src/expert_bank.hpp
+04eba891c4f16bd7ea210e718a777c1f459c9c624c54f9482aeea1cd068ea849  experiments/diagnostic-src/linear.hpp
+a162485b4a94c267c5e6035128f28cfd2a6d28b8f2d5a2a0df17001b323dbf5e  experiments/diagnostic-src/model.hpp
+6be75f0906a855fce135fa1e6946b58e6ffca6d5f6e3e6a079140758de73e6f1  experiments/diagnostic-src/numerics.hpp
+09b2bb07a21856b5e2c0ff37dcdc585296a7aa1e21f7cd2d02fbbded6efc3482  experiments/diagnostic-src/peer.hpp
+77ba07ed1c0a32b3f5dd6282f35ca88fcf8bad5aa2beb27892226e8041c8e6a0  experiments/diagnostic-src/layout.inc
+case json prompt [0, 128803, 25529, 1353, 26639, 19627, 582, 79666, 4, 304, 270, 6102, 294, 6310, 16, 128804, 128822] gold [24313, 79666, 16562, 106239, 62773] live_first_hash_equal True
+decision 0 gold 24313 argmax 24313 24313 nll 0.0018117235127883954 0.002785998008030276 kl 0.00019822176503876015
+decision 1 gold 79666 argmax 79666 79666 nll 5.962957749645739e-08 5.800430167819872e-08 kl 1.2274660590673205e-09
+decision 2 gold 16562 argmax 16562 16562 nll 0.5907244338787547 0.3297012212708656 kl 0.06177844943107087
+decision 3 gold 106239 argmax 106239 106239 nll 6.645153937442189e-07 7.425781312757847e-07 kl 1.4574281264213673e-08
+decision 4 gold 62773 argmax 62773 62773 nll 3.6442249938186473e-06 2.477562452469866e-06 kl 4.85118103405139e-07
+visible_gold 5 teacher_metal_hits 5 5 argmax_matches 5 mean_KL 0.012395434423192072 ppl 1.1258159989751415 1.0687589328805995
+decision 5 gold 1 argmax 1 1 nll 3.6369180934003996e-09 9.854162104381298e-09 kl 2.925933897055478e-09
+incl_eos 6 teacher_metal_hits 6 6 argmax_matches 6 mean_KL 0.010329529173649042 ppl 1.1037977735012974 1.0569792593882323
+guard exit=0 sampled_peak_KiB=240 swap_start_MiB=472.88 end_MiB=472.88 node=1 peak_sampled_MiB=472.88 thermal_peak=0

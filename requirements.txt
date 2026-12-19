@@ -1,0 +1,2 @@
+tokenizers>=0.20,<1.0
+numpy>=1.26

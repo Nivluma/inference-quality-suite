@@ -1,0 +1,1 @@
+{"case": "math", "path": "logs/math-m6-r1.log", "prompt": "17 * 13? Answer only with the number.", "generated": "221", "ids": [13723, 1], "eos": true, "passes": true}

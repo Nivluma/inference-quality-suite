@@ -1,0 +1,1 @@
+{"case": "json", "path": "logs/json-v3-16.log", "prompt": "Return only JSON mapping \"capital\" to the capital of Japan.", "generated": "{\"capital\":\"Tokyo\"}", "ids": [24313, 79666, 16562, 106239, 62773, 1], "eos": true, "passes": true}
